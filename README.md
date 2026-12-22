@@ -6,7 +6,7 @@ or delete it permanently.
 
 ## Install
 
-    claude plugin marketplace add alpdik/icloud-mail-marketplace
+    claude plugin marketplace add https://github.com/alpdik/icloud-mail-marketplace.git
     claude plugin install icloud-mail@icloud-mail-marketplace
 
 Then start Claude Code, run `/mcp`, choose `icloud-mail`, and sign in with the connector password.
