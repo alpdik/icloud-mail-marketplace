@@ -1,0 +1,8 @@
+{
+  "name": "icloud-mail",
+  "version": "0.1.0",
+  "description": "Search, read and organize iCloud mail. Can't send or permanently delete.",
+  "author": {
+    "name": "Alp Dikmen"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "icloud-mail-marketplace",
+  "owner": { "name": "Alp Dikmen" },
+  "description": "Self-hosted iCloud Mail connector for Claude",
+  "plugins": [
+    {
+      "name": "icloud-mail",
+      "source": "./plugins/icloud-mail",
+      "description": "Search, read and organize iCloud mail. Can't send or permanently delete."
+    }
+  ]
+}
